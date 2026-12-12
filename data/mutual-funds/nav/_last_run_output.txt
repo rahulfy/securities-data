@@ -20,6 +20,6 @@
     181,249 NAV rows
   2026-11: downloading 2026-11-01 to 2026-11-30
     172,847 NAV rows
-  2026-12: downloading 2026-12-01 to 2026-12-05
-    34,395 NAV rows
-Saved data/mutual-funds/nav/nav_2026.parquet (11.1 MB)
+  2026-12: downloading 2026-12-01 to 2026-12-12
+    79,522 NAV rows
+Saved data/mutual-funds/nav/nav_2026.parquet (11.2 MB)
